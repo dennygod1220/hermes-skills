@@ -1,0 +1,13 @@
+# Hermes skills external directory
+# This .gitignore is intentionally minimal — skills are meant to be version controlled.
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
